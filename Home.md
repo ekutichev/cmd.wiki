@@ -1,1 +1,1 @@
-Welcome to the cmd wiki!
+Добро пожаловать на cmd-wiki!
